@@ -6,7 +6,10 @@
 
 https://afdian.com/a/DeepSeekxbvvd
 
-- 图集上新与素材获取：https://afdian.com/a/DeepSeekxbvvd
+## 小红书笔记（图集预览）
+
+https://www.xiaohongshu.com/explore/6b2e7ff8000000000f029262
+
 - 图集内容：奶油风家居小物图集 50 张（1024×1024 高清 PNG）
 
 ## 其他公开项目
