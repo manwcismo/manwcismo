@@ -17,3 +17,9 @@ https://www.xiaohongshu.com/explore/6b2e7ff8000000000f029262
 - [zenith-x](https://github.com/manwcismo/zenith-x)：本地优先的 Windows AI 助手
 - [copilot-zh](https://github.com/manwcismo/copilot-zh)：GitHub Copilot 桌面版汉化工程
 - [adb-socks-bridge](https://github.com/manwcismo/adb-socks-bridge)：订阅桥接工具的本地兼容接口
+
+## 鸣谢
+
+- [haloFlux](https://github.com/Ryder191/haloflux) — Ryder191（RYDER CODE / Ms MAIKEBAIs CAT）：zenith-x 欢迎页的光环背景来自这个项目（仅限非商业使用）。
+- [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) — Nwflower：zenith-x 内 claude-style 换肤插件的移植来源。
+- [three.js](https://github.com/mrdoob/three.js)、[OpenCV Zoo](https://github.com/opencv/opencv_zoo)、[marked](https://github.com/markedjs/marked)、[highlight.js](https://github.com/highlightjs/highlight.js)、[brotli](https://github.com/google/brotli)、[pefile](https://github.com/erocarrera/pefile)、[socks-proxy-agent](https://github.com/TooTallNate/proxy-agents)、gost 等开源项目的作者。
