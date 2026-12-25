@@ -1,16 +1,16 @@
-## Hi there 👋
+# 奶油风家居小物图集｜原创数字素材
 
-<!--
-**manwcismo/manwcismo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+50 张极简棚拍风家居静物图：杯碗瓶罐、藤编木作、香薰蜡烛，奶油色无缝背景、柔光，无文字无 Logo、无水印，可商用。
 
-Here are some ideas to get you started:
+## 爱发电主页
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://afdian.com/a/DeepSeekxbvvd
+
+- 图集上新与素材获取：https://afdian.com/a/DeepSeekxbvvd
+- 图集内容：奶油风家居小物图集 50 张（1024×1024 高清 PNG）
+
+## 其他公开项目
+
+- [zenith-x](https://github.com/manwcismo/zenith-x)：本地优先的 Windows AI 助手
+- [copilot-zh](https://github.com/manwcismo/copilot-zh)：GitHub Copilot 桌面版汉化工程
+- [adb-socks-bridge](https://github.com/manwcismo/adb-socks-bridge)：订阅桥接工具的本地兼容接口
