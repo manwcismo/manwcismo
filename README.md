@@ -3,6 +3,7 @@
 ## 公开项目
 
 - [langbridge](https://github.com/manwcismo/langbridge)：23 个目标的代码翻译器——20 种编程语言 + B 语言 + x86-64 汇编 + 机器码互转，拖入文件选输出语言即可。在线演示：https://manwcismo.github.io/langbridge/
+-  [repodungeon](https://github.com/manwcismo/repodungeon)：把任意 GitHub 仓库变成可玩的像素地牢，文件是宝箱、issue 是怪物。在线演示：https://manwcismo.github.io/repodungeon/
 - [zenith-x](https://github.com/manwcismo/zenith-x)：本地优先的 Windows AI 助手
 - [copilot-zh](https://github.com/manwcismo/copilot-zh)：GitHub Copilot 桌面版汉化工程
 - [adb-socks-bridge](https://github.com/manwcismo/adb-socks-bridge)：订阅桥接工具的本地兼容接口
